@@ -39,4 +39,4 @@ A simple, single-player Wordle game built with Python.
 - **Word Dictionary** – Over 466k English words sourced from [dwyl/english-words](https://github.com/dwyl/english-words)
   - Original word list compiled from [infochimps.com](https://www.infochimps.com/) (archived)
   - Copyright belongs to the original infochimps dataset
-- **Game Inspiration** – [Wordle](https://www.wordle.com)
+- **Game Inspiration** – [Wordle](https://www.nytimes.com/games/wordle/index.html)
